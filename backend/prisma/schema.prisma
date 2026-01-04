@@ -1,0 +1,17 @@
+// This is your Prisma schema file
+// Learn more: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// User model will be added in Phase 3 (User Story 1)
+// Project model will be added in Phase 4 (User Story 2)
+// Task model will be added in Phase 5 (User Story 3)
+// ProjectMembership and TaskAssignment models will be added in Phase 6 (User Story 4)
+// KanbanColumn model will be added in Phase 7 (User Story 5)
